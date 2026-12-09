@@ -6,20 +6,21 @@
     <description>Kotobashi updates</description>
     <language>en</language>
     <item>
-      <title>Version 2.7.1</title>
-      <pubDate>Wed, 25 Nov 2026 19:21:04 +0000</pubDate>
-      <sparkle:version>2.7.1</sparkle:version>
-      <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
+      <title>Version 2.7.2</title>
+      <pubDate>Wed, 09 Dec 2026 02:11:32 +0000</pubDate>
+      <sparkle:version>2.7.2</sparkle:version>
+      <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-## 2.7.1 (2026-11-25)
+## 2.7.2 (2026-12-09)
 
 
 ### Improvements
 
-* Small improvements to the About page in Settings.
+* Kotobashi is notarized by Apple and opens without a security warning
+* After this update, macOS may ask once more to allow Kotobashi for Accessibility, Screen Recording or the microphone. If a shortcut stops working, turn Kotobashi off and on again in System Settings → Privacy & Security → Accessibility.
 ]]></description>
-      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.7.1/Kotobashi-2.7.1.dmg" length="11684312" type="application/octet-stream" sparkle:edSignature="7EFx7fImXCqJ8mulNvNta2kkV7Td37HgiktgCJogojN+RoCoF3Vffle8r/M5RszpLn/FiEUJlP5+vZJpXkp6Dg=="/>
+      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.7.2/Kotobashi-2.7.2.dmg" length="11716348" type="application/octet-stream" sparkle:edSignature="IWhyL/gjKCSWblMpSP5M1JB+KbFjhGsRp6FvKKk/elt1Vuior1e+S0YxgBAWGIyXT2g1ZeVa3AxxAh3xQ0fNAg=="/>
     </item>
   </channel>
 </rss>
