@@ -17,8 +17,9 @@
 
 ### Improvements
 
-* Kotobashi is notarized by Apple and opens without a security warning
-* After this update, macOS may ask once more to allow Kotobashi for Accessibility, Screen Recording or the microphone. If a shortcut stops working, turn Kotobashi off and on again in System Settings → Privacy & Security → Accessibility.
+* Kotobashi is notarized by Apple and opens without a security warning.
+* If an older Kotobashi won't open and macOS says it contains malware, it doesn't. The old version was signed with a certificate that is no longer valid. Download this version from the Releases page and drag it into Applications.
+* After installing, turn Kotobashi off and on again in System Settings → Privacy & Security → Accessibility (and Screen Recording if you use Live translation), so your shortcuts work again.
 ]]></description>
       <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.7.2/Kotobashi-2.7.2.dmg" length="11716348" type="application/octet-stream" sparkle:edSignature="IWhyL/gjKCSWblMpSP5M1JB+KbFjhGsRp6FvKKk/elt1Vuior1e+S0YxgBAWGIyXT2g1ZeVa3AxxAh3xQ0fNAg=="/>
     </item>
