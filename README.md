@@ -56,3 +56,5 @@ Requires a Mac with Apple silicon (M1 or later) and macOS 26 or later. Intel Mac
 ## Updates
 
 From the version that includes the updater onward, Kotobashi checks for new versions itself and installs them in the app (menu bar → Check for Updates…).
+
+If Kotobashi 2.7.1 or older won't open and macOS says it contains malware, it doesn't: those versions were signed with a certificate that is no longer valid, so they can't update themselves. Download the latest version from [Releases](https://github.com/riczescaran/kotobashi-releases/releases/latest) and drag it into Applications. Then turn Kotobashi off and on again in System Settings → Privacy & Security → Accessibility (and Screen Recording if you use Live translation), so your shortcuts work again.
