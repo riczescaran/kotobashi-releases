@@ -48,11 +48,11 @@ New in 2.0: Kotobashi translates a whole document, not only selected text.
 
 1. Download the latest `Kotobashi-<version>.dmg` from [Releases](https://github.com/riczescaran/kotobashi-releases/releases/latest).
 2. Open the `.dmg` and drag Kotobashi onto the Applications folder.
-3. Open Kotobashi. The first time, macOS says "Apple could not verify Kotobashi is free of malware". Click **Done**.
-4. Open System Settings → Privacy & Security, scroll down to the Kotobashi message, and click **Open Anyway**. Confirm with your password.
+3. Open Kotobashi from Applications. macOS may ask once to confirm opening an app downloaded from the internet: click **Open**.
+4. Grant Accessibility (and Microphone for Live translation) when asked.
 
 Requires a Mac with Apple silicon (M1 or later) and macOS 26 or later. Intel Macs aren't supported.
 
 ## Updates
 
-From the version that includes the updater onward, Kotobashi checks for new versions itself and installs them in the app (menu bar → Check for Updates…). Updates installed this way don't need the "Open Anyway" step again.
+From the version that includes the updater onward, Kotobashi checks for new versions itself and installs them in the app (menu bar → Check for Updates…).
