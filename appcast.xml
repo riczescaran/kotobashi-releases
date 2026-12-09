@@ -6,22 +6,25 @@
     <description>Kotobashi updates</description>
     <language>en</language>
     <item>
-      <title>Version 2.7.2</title>
-      <pubDate>Wed, 09 Dec 2026 02:11:32 +0000</pubDate>
-      <sparkle:version>2.7.2</sparkle:version>
-      <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
+      <title>Version 2.8.0</title>
+      <pubDate>Wed, 09 Dec 2026 18:48:30 +0000</pubDate>
+      <sparkle:version>2.8.0</sparkle:version>
+      <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-## 2.7.2 (2026-12-09)
+## 2.8.0 (2026-12-09)
+
+
+### New Features
+
+* Choose an offline speech model for Live translation captions
 
 
 ### Improvements
 
-* Kotobashi is notarized by Apple and opens without a security warning.
-* If an older Kotobashi won't open and macOS says it contains malware, it doesn't. The old version was signed with a certificate that is no longer valid. Download this version from the Releases page and drag it into Applications.
-* After installing, turn Kotobashi off and on again in System Settings → Privacy & Security → Accessibility (and Screen Recording if you use Live translation), so your shortcuts work again.
+* The menu bar and Live caption bar show which speech model is used
 ]]></description>
-      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.7.2/Kotobashi-2.7.2.dmg" length="11716348" type="application/octet-stream" sparkle:edSignature="IWhyL/gjKCSWblMpSP5M1JB+KbFjhGsRp6FvKKk/elt1Vuior1e+S0YxgBAWGIyXT2g1ZeVa3AxxAh3xQ0fNAg=="/>
+      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.8.0/Kotobashi-2.8.0.dmg" length="15073569" type="application/octet-stream" sparkle:edSignature="uEtPY2bZzeJfxy/qvtMLDTVk9r2+oeBlc30VCmnDzVVfKYyozZSRdKiRq1Ju0hPCtvUeoeC7rqGPUdoni6gBAg=="/>
     </item>
   </channel>
 </rss>
