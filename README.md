@@ -14,9 +14,7 @@ This repository only hosts the release downloads and the in-app update feed. The
 
 ## Features
 
-<p align="center"><img src="docs/overview-hero.jpg" alt="Select text in any app, press the bubble, and get a rewrite or a Japanese to English translation with a Replace button" width="100%"></p>
-
-<p align="center"><img src="docs/feature-grid.jpg" alt="Choose another wording, translate whole files, live translated captions, choosing your AI provider and running a free AI model on your Mac" width="100%"></p>
+<p align="center"><img src="docs/kotobashi-showcase.jpg" alt="Kotobashi: rewrite and translate in any app, choose another wording, translate whole files, live translated captions, choosing your AI provider, running a free AI model on your Mac, and managing downloaded models" width="100%"></p>
 
 - **Translate and rewrite in any app.** Select text and press a shortcut (⌃⌥⌘T to translate, ⌃⌥⌘R to rewrite; both can be changed, and Settings warns you when a shortcut is already used by macOS or another app), click the small button that appears next to your selection, or right-click → Services.
 - **Translate** detects the language for you. English goes to Japanese and everything else to English by default; you can change both languages and switch the direction.
