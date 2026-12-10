@@ -6,25 +6,20 @@
     <description>Kotobashi updates</description>
     <language>en</language>
     <item>
-      <title>Version 2.8.0</title>
-      <pubDate>Wed, 09 Dec 2026 18:48:30 +0000</pubDate>
-      <sparkle:version>2.8.0</sparkle:version>
-      <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
+      <title>Version 2.8.1</title>
+      <pubDate>Thu, 10 Dec 2026 09:15:27 +0000</pubDate>
+      <sparkle:version>2.8.1</sparkle:version>
+      <sparkle:shortVersionString>2.8.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-## 2.8.0 (2026-12-09)
+## 2.8.1 (2026-12-10)
 
 
-### New Features
+### Bug Fixes
 
-* Choose an offline speech model for Live translation captions
-
-
-### Improvements
-
-* The menu bar and Live caption bar show which speech model is used
+* Live translation no longer says no speech models are on this Mac when one is downloaded
 ]]></description>
-      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.8.0/Kotobashi-2.8.0.dmg" length="15073569" type="application/octet-stream" sparkle:edSignature="uEtPY2bZzeJfxy/qvtMLDTVk9r2+oeBlc30VCmnDzVVfKYyozZSRdKiRq1Ju0hPCtvUeoeC7rqGPUdoni6gBAg=="/>
+      <enclosure url="https://github.com/riczescaran/kotobashi-releases/releases/download/v2.8.1/Kotobashi-2.8.1.dmg" length="15104677" type="application/octet-stream" sparkle:edSignature="+UkAbvefGyIRS1idjHkXckwA9ZXFAh5G+qXX4oqob3w5Pjz5NZa4CwwJEABrEEyMo079OX0oEzh2ZAmrmcuvBQ=="/>
     </item>
   </channel>
 </rss>
